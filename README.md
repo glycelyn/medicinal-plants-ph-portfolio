@@ -93,6 +93,8 @@ The application underwent static code analysis, build verification, security con
 
 The project was successfully cloned from GitHub into a separate development directory, compiled, and tested without requiring the original private Android signing credentials.
 
+[View Detailed Software Testing and Quality Assurance Report](docs/testing.md)
+
 ## Security and Data Management
 
 - Implemented public read-only access to medicinal plant records.
