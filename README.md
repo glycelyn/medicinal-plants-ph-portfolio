@@ -135,6 +135,8 @@ The project was successfully cloned from GitHub into a separate development dire
 
 ## Development Challenges and Solutions
 
+[View Detailed Development Challenges and Solutions](docs/development.md)
+
 ### Cloud Database Integration
 
 Implemented centralized medicinal plant data retrieval using Firebase Cloud Firestore to support organized and maintainable application content.
