@@ -100,9 +100,22 @@ The project was successfully cloned from GitHub into a separate development dire
 - Configured Git commit email privacy.
 - Maintained the complete application source code in a private repository.
 
+
 ## Application Screenshots
 
-Application screenshots demonstrating the user interface and core functionality will be available in this section.
+Actual screenshots of Medicinal Plants PH running on Android.
+
+### Application Overview
+
+| Splash Screen | Home Screen | Plant Library |
+|:---:|:---:|:---:|
+| <img src="screenshots/splash_screen.png" width="230"> | <img src="screenshots/home_screen.png" width="230"> | <img src="screenshots/plant_library.png" width="230"> |
+
+### Core Application Features
+
+| Plant Details | Information Assistant | About and References |
+|:---:|:---:|:---:|
+| <img src="screenshots/plant_details.png" width="230"> | <img src="screenshots/chat_screen.png" width="230"> | <img src="screenshots/about_screen.png" width="230"> |
 
 ## Development Challenges and Solutions
 
