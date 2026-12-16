@@ -137,6 +137,24 @@ The project was successfully cloned from GitHub into a separate development dire
 
 [View Detailed Development Challenges and Solutions](docs/development.md)
 
+## Selected Code Samples
+
+The following standalone Dart examples demonstrate
+programming, data modeling, search functionality,
+input validation, and software testing concepts.
+
+| Code Sample | Description |
+|---|---|
+| [Dart Search Demonstration](code-samples/plant_search.dart) | Object-oriented programming, data modeling, and search logic |
+| [Functional Testing Demonstration](code-samples/plant_search_test.dart) | Seven positive and negative search test cases |
+
+These examples are separate from the production application
+and contain no confidential information, private credentials,
+or proprietary application implementation.
+
+The complete Medicinal Plants PH source code remains private.
+
+
 ### Cloud Database Integration
 
 Implemented centralized medicinal plant data retrieval using Firebase Cloud Firestore to support organized and maintainable application content.
