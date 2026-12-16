@@ -45,6 +45,9 @@ The project combines mobile application development, cloud database integration,
 
 The application follows a structured approach that separates user interface components, data models, and database services.
 
+[View System Architecture Diagram and Technical Documentation](docs/architecture.md)
+
+
 **Presentation Layer**
 
 Flutter screens, application navigation, reusable interface components, and application themes.
