@@ -203,11 +203,45 @@ Selected technical examples and application demonstrations may be made available
 
 ## Future Enhancements
 
-- Expand the medicinal plant database.
-- Improve application performance and accessibility.
-- Expand automated software testing.
-- Enhance interactive educational features.
-- Publish the application on Google Play.
+## Future Enhancements
+
+Medicinal Plants PH is designed as an evolving educational platform, with future enhancements focused on interactive learning, artificial intelligence, medical reliability, and accessibility.
+
+### Augmented Reality (AR) Integration
+- Transform traditional plant images into interactive augmented reality experiences.
+- Allow users to visualize medicinal plants through immersive 3D representations.
+- Provide interactive plant exploration to enhance educational engagement and understanding.
+
+### AI-Powered Chatbot
+- Introduce an intelligent conversational assistant specializing in medicinal plant information.
+- Provide context-aware responses grounded in reliable and medically reviewed educational resources.
+- Implement appropriate safety mechanisms to prevent misleading information and unsupported medical recommendations.
+
+### Medical and Professional Content Review
+- Seek professional review and validation from licensed physicians and qualified healthcare professionals.
+- Review medicinal plant descriptions, traditional uses, preparation methods, contraindications, and safety precautions.
+- Establish a reliable content review process supported by credible medical and scientific references.
+
+### Instructional Preparation Videos
+- Provide step-by-step educational videos demonstrating appropriate medicinal plant preparation methods.
+- Include professionally reviewed safety instructions and precautions.
+- Enhance users' understanding through accessible visual learning materials.
+
+### Expanded Medicinal Plant Database
+- Include additional medicinal plants supported by reliable scientific and educational references.
+- Expand plant profiles with relevant safety information and supporting documentation.
+
+### Application Accessibility and Performance
+- Enhance offline functionality.
+- Improve application accessibility and user experience.
+- Support additional language options.
+- Expand automated testing and optimize application performance.
+
+### Long-Term Vision
+
+To develop an accessible, interactive, and evidence-informed medicinal plant educational platform that combines traditional knowledge, modern technology, artificial intelligence, and professional healthcare guidance.
+
+All proposed enhancements are subject to further development, technical feasibility, safety evaluation, and professional content review.
 
 ## Medical Disclaimer
 
