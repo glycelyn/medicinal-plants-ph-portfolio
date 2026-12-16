@@ -103,19 +103,30 @@ The project was successfully cloned from GitHub into a separate development dire
 
 ## Application Screenshots
 
-Actual screenshots of Medicinal Plants PH running on Android.
-
 ### Application Overview
 
-| Splash Screen | Home Screen | Plant Library |
-|:---:|:---:|:---:|
-| <img src="screenshots/splash_screen.png" width="230"> | <img src="screenshots/home_screen.png" width="230"> | <img src="screenshots/plant_library.png" width="230"> |
+<p align="center">
+  <img src="screenshots/splashscreen.jpg" width="28%" alt="Splash Screen" />
+  <img src="screenshots/homeTopScreen.jpg" width="28%" alt="Home Screen" />
+  <img src="screenshots/homescreenbottom.jpg" width="28%" alt="Home Screen" />
+ </p>
 
-### Core Application Features
+### Application Features
 
-| Plant Details | Information Assistant | About and References |
-|:---:|:---:|:---:|
-| <img src="screenshots/plant_details.png" width="230"> | <img src="screenshots/chat_screen.png" width="230"> | <img src="screenshots/about_screen.png" width="230"> |
+<p align="center">
+  <img src="screenshots/akapulkoTopscreen.jpg" width="28%" alt="Plant Details" />
+  <img src="screenshots/akapulkoMidScreen.jpg" width="28%" alt="Plant Details" />
+  <img src="screenshots/akapulkoBottomScreen.jpg" width="28%" alt="Plant Details" />
+  <img src="screenshots/askPlantChat.jpg" width="28%" alt="Plant Information Assistant" />
+  <img src="screenshots/homescreen10plants.jpg" width="28%" alt="10 Medicinal Plants" />
+</p>
+
+### About and References
+
+<p align="center">
+  <img src="screenshots/aboutAndreferences.jpg" width="28%" alt="About and References" />
+</p>
+
 
 ## Development Challenges and Solutions
 
